@@ -1,0 +1,31 @@
+a#username:link, a#username:visited, a#username:hover {
+    color: transparent;
+    text-decoration: none;
+    background-clip: text;
+    background-image: linear-gradient(90deg,rgba(91, 206, 250, 1) 0%, rgba(245, 169, 184, 1) 25%, rgba(255, 255, 255, 1) 50%, rgba(245, 169, 184, 1) 75%, rgba(91, 206, 250, 1) 100%);
+    background-position-x: 0;
+    background-repeat: repeat;
+    background-size: 200% 100%;
+    animation: usernameAnim 2s linear infinite;
+}
+
+@keyframes usernameAnim {
+    0%{background-position:100% 50%}
+    100%{background-position:-100% 50%} /* instead of 0% 50% */
+}
+
+
+a#footerLink:link, a#footerLink:visited, a#footerLink:hover {
+    color: #5bcefa;
+    text-decoration: none;
+}
+
+.bg-navBar {
+    --bs-bg-opacity: 1;
+    background-color: rgba(113, 90, 77, 1);
+}
+
+.bg-header {
+    --bs-bg-opacity: 1;
+    background-color: rgba(77, 100, 113, 1);
+}
